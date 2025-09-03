@@ -1,0 +1,156 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1f3a, #3b3b98);
+  color: #fff;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-container {
+  background: #2c2c54;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ffda79;
+}
+
+#question {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option {
+  background: #40407a;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.option:hover {
+  background: #706fd3;
+}
+
+.option.selected {
+  background: #34ace0;
+}
+
+#nextBtn {
+  background: #ff793f;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#nextBtn:hover {
+  background: #ff5252;
+}
+
+#result {
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1f3a, #3b3b98);
+  color: #fff;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-container {
+  background: #2c2c54;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ffda79;
+}
+
+#question {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option {
+  background: #40407a;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.option:hover {
+  background: #706fd3;
+}
+
+.option.selected {
+  background: #34ace0;
+}
+
+#nextBtn {
+  background: #ff793f;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#nextBtn:hover {
+  background: #ff5252;
+}
+
+#result {
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
